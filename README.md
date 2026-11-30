@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,880 · **Forks**: 796 · **Open issues**: 1,330 · **Contributors**: 219
+- **Stars**: 5,881 · **Forks**: 799 · **Open issues**: 1,332 · **Contributors**: 219
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 3097 · **Open PRs**: 113 · **Closed issues**: 1070 · **Open issues**: 260 · **Commits**: 3253
+- **Releases**: 50 · **Merged PRs**: 3097 · **Open PRs**: 114 · **Closed issues**: 1070 · **Open issues**: 262 · **Commits**: 3253
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 38 | 50 | 7 | 28 | 59 |
-| last60d | 2026-09-30 | 2 | 86 | 79 | 14 | 49 | 112 |
-| 90d | 2026-08-31 | 2 | 96 | 91 | 20 | 52 | 138 |
-| last180d | 2026-06-02 | 2 | 113 | 111 | 26 | 68 | 161 |
-| 360d | 2025-12-04 | 3 | 184 | 113 | 36 | 83 | 229 |
-| last720d | 2024-12-09 | 9 | 402 | 113 | 86 | 118 | 452 |
+| 30d | 2026-10-31 | 1 | 38 | 50 | 7 | 30 | 0 |
+| last60d | 2026-10-01 | 2 | 77 | 79 | 12 | 49 | 0 |
+| 90d | 2026-09-01 | 2 | 95 | 92 | 20 | 54 | 0 |
+| last180d | 2026-06-03 | 2 | 113 | 112 | 26 | 70 | 0 |
+| 360d | 2025-12-05 | 3 | 184 | 114 | 34 | 85 | 0 |
+| last720d | 2024-12-10 | 9 | 401 | 114 | 85 | 120 | 452 |
 
 ## Release assets
 
@@ -76,6 +76,15 @@ Lowest-scoring checks:
 | [scorecard_5.7.0_windows_arm64.tar.gz](https://github.com/ossf/scorecard/releases/download/v5.7.0/scorecard_5.7.0_windows_arm64.tar.gz) | 24.8 MiB | `native/win/arm64` |
 | [scorecard_checksums.txt](https://github.com/ossf/scorecard/releases/download/v5.7.0/scorecard_checksums.txt) | 612 B | `other` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/scorecard). **3** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `5.5.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for scorecard lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `scorecard` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +94,4 @@ Install metadata for scorecard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:33:10Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:36:52Z._
