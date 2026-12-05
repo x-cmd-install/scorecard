@@ -26,7 +26,7 @@ Total: **90,375** lines of code across **752** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.7 / 10**
+Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,894 · **Forks**: 804 · **Open issues**: 1,334 · **Contributors**: 220
+- **Stars**: 5,898 · **Forks**: 807 · **Open issues**: 1,334 · **Contributors**: 220
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 3098 · **Open PRs**: 120 · **Closed issues**: 1070 · **Open issues**: 264 · **Commits**: 3253
+- **Releases**: 50 · **Merged PRs**: 3098 · **Open PRs**: 121 · **Closed issues**: 1070 · **Open issues**: 264 · **Commits**: 3253
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 37 | 48 | 2 | 25 | 59 |
-| last60d | 2026-10-05 | 2 | 71 | 76 | 12 | 49 | 112 |
-| 90d | 2026-09-05 | 2 | 95 | 95 | 20 | 55 | 138 |
-| last180d | 2026-06-07 | 2 | 114 | 118 | 26 | 70 | 161 |
-| 360d | 2025-12-09 | 3 | 181 | 120 | 34 | 87 | 229 |
-| last720d | 2024-12-14 | 9 | 392 | 120 | 83 | 122 | 440 |
+| 30d | 2026-11-05 | 1 | 32 | 48 | 2 | 24 | 0 |
+| last60d | 2026-10-06 | 2 | 69 | 77 | 12 | 49 | 0 |
+| 90d | 2026-09-06 | 2 | 95 | 96 | 19 | 55 | 0 |
+| last180d | 2026-06-08 | 2 | 114 | 119 | 26 | 70 | 0 |
+| 360d | 2025-12-10 | 3 | 181 | 121 | 34 | 87 | 0 |
+| last720d | 2024-12-15 | 9 | 392 | 121 | 83 | 122 | 440 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for scorecard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:01:04Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:13:56Z._
