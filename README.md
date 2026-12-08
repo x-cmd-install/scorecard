@@ -14,11 +14,11 @@ x install scorecard
 
 ## Code insight
 
-Total: **90,375** lines of code across **752** files in the top 5 languages.
+Total: **90,394** lines of code across **752** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 84,435 | 12,383 | 8,413 | 601 |
+| Go | 84,454 | 12,387 | 8,414 | 601 |
 | Yaml | 4,254 | 1,309 | 294 | 128 |
 | Svg | 810 | 2 | 0 | 5 |
 | Sh | 230 | 267 | 73 | 17 |
@@ -30,7 +30,7 @@ Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 9/20 approved changesets -- score normalized to 4
+- **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
 
 ## Source
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.7.0` (2026-11-19)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-08
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 5,905 · **Forks**: 810 · **Open issues**: 1,336 · **Contributors**: 220
+- **Stars**: 5,909 · **Forks**: 814 · **Open issues**: 1,337 · **Contributors**: 221
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 3098 · **Open PRs**: 126 · **Closed issues**: 1070 · **Open issues**: 266 · **Commits**: 3253
+- **Releases**: 50 · **Merged PRs**: 3100 · **Open PRs**: 126 · **Closed issues**: 1070 · **Open issues**: 267 · **Commits**: 3255
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 18 | 42 | 2 | 26 | 22 |
-| last60d | 2026-10-08 | 2 | 68 | 82 | 12 | 51 | 100 |
-| 90d | 2026-09-08 | 2 | 93 | 100 | 18 | 57 | 136 |
-| last180d | 2026-06-10 | 2 | 114 | 124 | 26 | 72 | 161 |
-| 360d | 2025-12-12 | 3 | 180 | 126 | 34 | 89 | 225 |
-| last720d | 2024-12-17 | 9 | 390 | 126 | 83 | 124 | 438 |
+| 30d | 2026-11-08 | 1 | 20 | 41 | 2 | 26 | 24 |
+| last60d | 2026-10-09 | 2 | 69 | 82 | 12 | 52 | 102 |
+| 90d | 2026-09-09 | 2 | 95 | 99 | 18 | 58 | 138 |
+| last180d | 2026-06-11 | 2 | 116 | 124 | 26 | 73 | 163 |
+| 360d | 2025-12-13 | 3 | 182 | 126 | 34 | 90 | 227 |
+| last720d | 2024-12-18 | 9 | 392 | 126 | 81 | 125 | 439 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for scorecard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:24:14Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:24:37Z._
