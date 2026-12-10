@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,911 · **Forks**: 816 · **Open issues**: 1,337 · **Contributors**: 221
+- **Stars**: 5,914 · **Forks**: 818 · **Open issues**: 1,337 · **Contributors**: 221
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 19 | 39 | 2 | 23 | 24 |
-| last60d | 2026-10-10 | 2 | 68 | 83 | 11 | 52 | 102 |
-| 90d | 2026-09-10 | 2 | 94 | 99 | 17 | 58 | 138 |
-| last180d | 2026-06-12 | 2 | 116 | 125 | 26 | 73 | 163 |
-| 360d | 2025-12-14 | 3 | 182 | 127 | 34 | 90 | 227 |
-| last720d | 2024-12-19 | 9 | 392 | 127 | 81 | 125 | 439 |
+| 30d | 2026-11-10 | 1 | 19 | 39 | 2 | 23 | 24 |
+| last60d | 2026-10-11 | 2 | 64 | 83 | 11 | 50 | 102 |
+| 90d | 2026-09-11 | 2 | 94 | 98 | 16 | 58 | 138 |
+| last180d | 2026-06-13 | 2 | 116 | 125 | 25 | 73 | 163 |
+| 360d | 2025-12-15 | 3 | 180 | 127 | 34 | 90 | 227 |
+| last720d | 2024-12-20 | 9 | 392 | 127 | 81 | 125 | 439 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for scorecard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:21:01Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:42:03Z._
