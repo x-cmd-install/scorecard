@@ -26,11 +26,12 @@ x install scorecard
 
 ## OpenSSF Scorecard 评分
 
-总评分: **8.6 / 10**
+总评分: **8.5 / 10**
 
 评分最低的几项:
 
 - **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## 源代码
 
@@ -46,7 +47,7 @@ x install scorecard
 
 ## 流行度
 
-- **Star**: 5,918 · **Fork**: 820 · **开放 issue**: 1,338 · **贡献者**: 221
+- **Star**: 5,919 · **Fork**: 820 · **开放 issue**: 1,338 · **贡献者**: 221
 
 ## 累计统计
 
@@ -56,12 +57,12 @@ x install scorecard
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 18 | 38 | 2 | 23 | 24 |
-| last60d | 2026-10-12 | 2 | 63 | 82 | 11 | 49 | 102 |
-| 90d | 2026-09-12 | 2 | 94 | 100 | 16 | 59 | 138 |
-| last180d | 2026-06-14 | 2 | 116 | 127 | 25 | 74 | 163 |
-| 360d | 2025-12-16 | 3 | 177 | 129 | 34 | 91 | 227 |
-| last720d | 2024-12-21 | 9 | 392 | 129 | 81 | 126 | 439 |
+| 30d | 2026-11-12 | 1 | 17 | 38 | 2 | 23 | 24 |
+| last60d | 2026-10-13 | 1 | 62 | 80 | 9 | 48 | 102 |
+| 90d | 2026-09-13 | 2 | 94 | 100 | 16 | 59 | 138 |
+| last180d | 2026-06-15 | 2 | 116 | 127 | 25 | 74 | 163 |
+| 360d | 2025-12-17 | 3 | 177 | 129 | 34 | 90 | 227 |
+| last720d | 2024-12-22 | 9 | 392 | 129 | 81 | 126 | 439 |
 
 ## Release 资产
 
@@ -85,4 +86,4 @@ scorecard 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:27:02Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T16:39:35Z._

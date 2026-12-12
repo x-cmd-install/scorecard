@@ -26,11 +26,12 @@ Total: **90,394** lines of code across **752** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.6 / 10**
+Overall score: **8.5 / 10**
 
 Lowest-scoring checks:
 
 - **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## Source
 
@@ -46,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,918 · **Forks**: 820 · **Open issues**: 1,338 · **Contributors**: 221
+- **Stars**: 5,919 · **Forks**: 820 · **Open issues**: 1,338 · **Contributors**: 221
 
 ## Totals (cumulative)
 
@@ -56,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 18 | 38 | 2 | 23 | 24 |
-| last60d | 2026-10-12 | 2 | 63 | 82 | 11 | 49 | 102 |
-| 90d | 2026-09-12 | 2 | 94 | 100 | 16 | 59 | 138 |
-| last180d | 2026-06-14 | 2 | 116 | 127 | 25 | 74 | 163 |
-| 360d | 2025-12-16 | 3 | 177 | 129 | 34 | 91 | 227 |
-| last720d | 2024-12-21 | 9 | 392 | 129 | 81 | 126 | 439 |
+| 30d | 2026-11-12 | 1 | 17 | 38 | 2 | 23 | 24 |
+| last60d | 2026-10-13 | 1 | 62 | 80 | 9 | 48 | 102 |
+| 90d | 2026-09-13 | 2 | 94 | 100 | 16 | 59 | 138 |
+| last180d | 2026-06-15 | 2 | 116 | 127 | 25 | 74 | 163 |
+| 360d | 2025-12-17 | 3 | 177 | 129 | 34 | 90 | 227 |
+| last720d | 2024-12-22 | 9 | 392 | 129 | 81 | 126 | 439 |
 
 ## Release assets
 
@@ -85,4 +86,4 @@ Install metadata for scorecard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:27:02Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:39:34Z._
