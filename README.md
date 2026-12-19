@@ -26,12 +26,11 @@ Total: **90,394** lines of code across **752** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.5 / 10**
+Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
 - **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## Source
 
@@ -47,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,939 · **Forks**: 832 · **Open issues**: 1,345 · **Contributors**: 220
+- **Stars**: 5,946 · **Forks**: 830 · **Open issues**: 1,345 · **Contributors**: 220
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 3100 · **Open PRs**: 137 · **Closed issues**: 1071 · **Open issues**: 274 · **Commits**: 3255
+- **Releases**: 50 · **Merged PRs**: 3100 · **Open PRs**: 138 · **Closed issues**: 1071 · **Open issues**: 274 · **Commits**: 3255
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 5 | 42 | 2 | 26 | 4 |
-| last60d | 2026-10-19 | 1 | 53 | 83 | 10 | 47 | 91 |
-| 90d | 2026-09-19 | 2 | 93 | 104 | 16 | 64 | 138 |
-| last180d | 2026-06-21 | 2 | 116 | 132 | 26 | 78 | 163 |
-| 360d | 2025-12-23 | 3 | 177 | 137 | 34 | 96 | 227 |
-| last720d | 2024-12-28 | 9 | 389 | 137 | 82 | 132 | 437 |
+| 30d | 2026-11-19 | 1 | 4 | 42 | 2 | 26 | 4 |
+| last60d | 2026-10-20 | 1 | 53 | 85 | 10 | 46 | 91 |
+| 90d | 2026-09-20 | 2 | 93 | 105 | 16 | 64 | 138 |
+| last180d | 2026-06-22 | 2 | 116 | 133 | 26 | 78 | 163 |
+| 360d | 2025-12-24 | 3 | 177 | 138 | 34 | 96 | 227 |
+| last720d | 2024-12-29 | 9 | 389 | 138 | 82 | 132 | 437 |
 
 ## Release assets
 
@@ -95,4 +94,4 @@ Install metadata for scorecard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:16:21Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:03:42Z._
