@@ -30,7 +30,7 @@ Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 8/19 approved changesets -- score normalized to 4
+- **Code-Review** (4/10) — Found 8/18 approved changesets -- score normalized to 4
 
 ## Source
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.7.0` (2026-11-19)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-27
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 5,969 · **Forks**: 846 · **Open issues**: 1,348 · **Contributors**: 220
+- **Stars**: 5,974 · **Forks**: 848 · **Open issues**: 1,348 · **Contributors**: 220
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 3101 · **Open PRs**: 146 · **Closed issues**: 1071 · **Open issues**: 277 · **Commits**: 3256
+- **Releases**: 50 · **Merged PRs**: 3102 · **Open PRs**: 147 · **Closed issues**: 1071 · **Open issues**: 277 · **Commits**: 3257
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 3 | 39 | 1 | 19 | 4 |
-| last60d | 2026-10-28 | 1 | 42 | 89 | 9 | 46 | 84 |
-| 90d | 2026-09-28 | 2 | 90 | 110 | 16 | 66 | 136 |
-| last180d | 2026-06-30 | 2 | 115 | 141 | 26 | 81 | 164 |
-| 360d | 2026-01-01 | 3 | 176 | 146 | 34 | 99 | 227 |
-| last720d | 2025-01-06 | 9 | 383 | 146 | 81 | 135 | 435 |
+| 30d | 2026-11-28 | 0 | 4 | 37 | 1 | 17 | 4 |
+| last60d | 2026-10-29 | 1 | 43 | 88 | 8 | 45 | 67 |
+| 90d | 2026-09-29 | 2 | 91 | 111 | 15 | 66 | 121 |
+| last180d | 2026-07-01 | 2 | 116 | 142 | 26 | 81 | 165 |
+| 360d | 2026-01-02 | 3 | 177 | 147 | 34 | 99 | 228 |
+| last720d | 2025-01-07 | 9 | 384 | 147 | 81 | 135 | 432 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for scorecard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:53:39Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:39:58Z._
